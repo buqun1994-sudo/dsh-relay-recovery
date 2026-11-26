@@ -1,0 +1,36 @@
+{
+  "name": "dsh-relay-recovery",
+  "version": "0.1.8",
+  "private": true,
+  "description": "Bounded DSH recovery on the failed request’s provider and model.",
+  "type": "module",
+  "main": "index-v0.1.8.js",
+  "exports": {
+    ".": "./index-v0.1.8.js",
+    "./v0.1.8": "./index-v0.1.8.js",
+    "./v0.1.7": "./index-v0.1.7.js",
+    "./v0.1.6": "./index-v0.1.6.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index-v0.1.8.js",
+    "index-v0.1.7.js",
+    "index-v0.1.6.js",
+    "cordis.patch.yml",
+    "README.md",
+    "SYNC.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buqun1994-sudo/dsh-relay-recovery.git"
+  }
+}

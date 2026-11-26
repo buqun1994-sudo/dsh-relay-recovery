@@ -1,0 +1,18 @@
+# Local dependencies and build or test output
+node_modules/
+.DS_Store
+*.tgz
+integration*-results*.json
+deployment-*.json
+
+# Retained local files from earlier releases
+index.js
+index-v0.1.4.js
+index-v0.1.5.js
+test-integration.mjs
+test-integration-v017.mjs
+verify-live-*.js
+probe-import-*.js
+profile.shared.patch.yml
+profile.package.template.json
+ROLLBACK-*.md
